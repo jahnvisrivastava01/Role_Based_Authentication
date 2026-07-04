@@ -1,0 +1,38 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# User secrets
+secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# SQL Server
+*.mdf
+*.ldf
+
+# Publish output
+publish/
+
+# NuGet packages
+*.nupkg
